@@ -3,7 +3,7 @@
   
   <h1>Hi, I'm Pratyush Rathore 👋</h1>
   
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=D72CF7&center=true&width=435&lines=MERN+Stack+Developer;Football+%26+Sports+Enthusiast+%E2%9A%BD;Code+by+mind+%F0%9F%92%BB+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=D72CF7&center=true&vCenter=true&width=600&height=56&lines=MERN+Stack+Developer;Football+%26+Sports+Enthusiast+%E2%9A%BD;Code+by+mind+%F0%9F%92%BB+%7C+Football+by+heart+%E2%9A%BD" alt="Typing SVG" /></a>
   <br/>
   
   <p>
