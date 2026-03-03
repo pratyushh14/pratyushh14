@@ -7,7 +7,7 @@
   <br/>
   
   <p>
-    <a href="https://www.linkedin.com/in/markandey-krishna-mishra/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
+    <a href="https://www.linkedin.com/in/pratyush-rathore-09807620a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
     <!-- <a href="https://mkm-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio Badge"/></a> -->
     <a href="mailto:pratyushrathore2005@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge"/></a>
   </p>
@@ -35,7 +35,7 @@ Final-year Computer Science student combining athletic discipline and problem-so
 
 ### 🛠️ Tech Stack
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,javascript,typescript,html,css,react,nodejs,express,mongodb,mysql,tailwind,firebase,framermotion,vercel,git,github&perline=8" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=cpp,docker,flutter,javascript,typescript,html,css,react,nodejs,express,mongodb,mysql,tailwind,firebase,framermotion,vercel,git,github&perline=8" alt="Tech Stack"/>
 </div>
 
 ---
