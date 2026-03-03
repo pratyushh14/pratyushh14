@@ -35,7 +35,7 @@ Final-year Computer Science student combining athletic discipline and problem-so
 
 ### 🛠️ Tech Stack
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,docker,flutter,javascript,typescript,html,css,react,nodejs,express,mongodb,mysql,tailwind,firebase,framermotion,vercel,git,github&perline=8" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=cpp,docker,flutter,javascript,typescript,html,css,react,nodejs,express,mongodb,mysql,tailwind,firebase,vercel,git,github&perline=8" alt="Tech Stack"/>
 </div>
 
 ---
